@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+outputs/*.svg
+outputs/*.pdf
+*.safetensors
+*.pt
+*.pth
+.DS_Store

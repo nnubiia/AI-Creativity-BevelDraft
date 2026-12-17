@@ -1,0 +1,6 @@
+numpy>=1.26.0
+PyYAML>=6.0.1
+shapely>=2.0.0
+svgwrite>=1.4.3
+opencv-python>=4.9.0
+trimesh>=4.0.0

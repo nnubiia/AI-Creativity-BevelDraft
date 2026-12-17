@@ -1,0 +1,11 @@
+# Default reproducible experiment config for BevelDraft
+seed: 42
+foam:
+  thickness_mm: 5.0        # Typical cosplay EVA foam: 2.0, 5.0, or 10.0
+  bevel_angle_deg: 45.0    # Edge bevel angle (0 = straight butt joint, 45 = mitred joint)
+  seam_allowance_mm: 0.0   # Optional extra allowance
+output:
+  directory: "outputs"
+  calibration_box_mm: 100.0
+  include_notches: true
+  notch_spacing_mm: 40.0
