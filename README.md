@@ -25,7 +25,6 @@ beveldraft-eva-foam/
 │       ├── __init__.py
 │       └── svg_exporter.py    # Layered SVG output with 100mm calibration box
 ├── run_prototype.py           # CLI entry point to run a reproducible test build
-├── run_advanced_draft.py      # Standalone interactive experiment script
 ├── pyproject.toml             # Project metadata & dependencies
 ├── requirements.txt           # Pip-friendly dependency list
 └── .gitignore
